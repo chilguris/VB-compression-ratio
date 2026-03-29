@@ -1,3 +1,4 @@
+<!DOCTYPE html><html><body><div id="root"></div><script type="text/babel">
 import React, { useMemo, useState } from "react";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -252,3 +253,11 @@ function ResultRow({ label, value, strong = false }) {
     </div>
   );
 }
+      </script><script src="
+                 [https://unpkg.com/react@18/umd/react.development.js]
+      (https://unpkg.com/react@18/umd/react.development.js)"></script><script
+                                                                        src="[https://unpkg.com/react-dom@18/umd/react-dom.development.js]
+      (https://unpkg.com/react-dom@18/umd/react-dom.development.js)"></script>
+      <script src="[https://unpkg.com/@babel/standalone/babel.min.js]
+      (https://unpkg.com/@babel/standalone/babel.min.js)"></script></body>
+      </html>
